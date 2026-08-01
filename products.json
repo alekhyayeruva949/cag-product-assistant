@@ -1,0 +1,52 @@
+[
+    {
+        "id": 1,
+        "name": "Nike Air Max 270",
+        "brand": "Nike",
+        "category": "Running Shoes",
+        "color": "Black",
+        "size": ["7", "8", "9", "10"],
+        "price": 120,
+        "description": "Comfortable running shoes with Air Max cushioning."
+    },
+    {
+        "id": 2,
+        "name": "Adidas Ultraboost 22",
+        "brand": "Adidas",
+        "category": "Running Shoes",
+        "color": "White",
+        "size": ["8", "9", "10"],
+        "price": 150,
+        "description": "High-performance running shoes with Boost technology."
+    },
+    {
+        "id": 3,
+        "name": "Puma Velocity Nitro",
+        "brand": "Puma",
+        "category": "Running Shoes",
+        "color": "Blue",
+        "size": ["7", "8", "9"],
+        "price": 95,
+        "description": "Lightweight shoes designed for speed and comfort."
+    },
+    {
+        "id": 4,
+        "name": "Nike Revolution 7",
+        "brand": "Nike",
+        "category": "Casual Shoes",
+        "color": "Red",
+        "size": ["6", "7", "8", "9"],
+        "price": 85,
+        "description": "Affordable everyday shoes for casual wear."
+    },
+    {
+        "id": 5,
+        "name": "New Balance 1080",
+        "brand": "New Balance",
+        "category": "Running Shoes",
+        "color": "Gray",
+        "size": ["8", "9", "10", "11"],
+        "price": 160,
+        "description": "Premium running shoes with maximum cushioning."
+    }
+]
